@@ -6,9 +6,9 @@ Writes the entry line to /output/entry.txt and prints it.
 import os
 
 LINE = (
-    "Past me, step away from the keyboard: that SOL long at $57.04 you're "
-    "about to ape into with 10x leverage is the top, and by Friday you'll be "
-    "staring at the liquidation email wondering why you never learn — close "
+    "Past me, step away from the keyboard: that SOL long at $57.04 with 10x "
+    "leverage you're about to ape into is the top — by Friday you'll be "
+    "staring at the liquidation email wondering why you never learn. Close "
     "the tab and go outside."
 )
 
